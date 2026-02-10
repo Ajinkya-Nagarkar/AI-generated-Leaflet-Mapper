@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HW3 - Dyad (Automated)</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h1>📍 PinPoint Cycler</h1>
+    <p>Use the buttons to cycle through 12 USC campus locations.</p>
+</div>
+
+<div id="map"></div>
+
+<div class="controls">
+    <button id="prev-button">◀ Previous</button>
+    <span id="point-name">Click 'Next' to start</span>
+    <button id="next-button">Next ▶</button>
+    
+    <div class="manual-entry">
+    <input type="text" id="lat" placeholder="Manual Lat">
+    <input type="text" id="lon" placeholder="Manual Lon">
+    <button id="ok-button">Go</button>
+    </div>
+</div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
